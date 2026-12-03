@@ -1,32 +1,32 @@
 {
-  "version": "3.50.0-0.2.pre",
+  "version": "3.51.0-0.3.pre",
   "channel": "beta",
-  "revision": "9c0b99ee217e45b5d0137570994a36ce3b2ad8b9",
+  "revision": "45805c891c14ffae3c43197b92a43e589014a460",
   "archives": {
     "aarch64-darwin": {
-      "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/macos/flutter_macos_arm64_3.50.0-0.2.pre-beta.zip",
-      "sha256": "61702b489191dba681bdb60e65ebc57f175ba648bb92fa05b38ec6a30298d2e3"
+      "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/macos/flutter_macos_arm64_3.51.0-0.3.pre-beta.zip",
+      "sha256": "cbaf08d17b24b2f3c4381882c74e25cf683f7ee3afb81d1e95d2ddcdb442ffe8"
     },
     "x86_64-linux": {
-      "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/linux/flutter_linux_3.50.0-0.2.pre-beta.tar.xz",
-      "sha256": "6516ae185eb8b245bd10fb70197cc77dbdfa0ad084e33ce16fd6a83ca8b013ce"
+      "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/linux/flutter_linux_3.51.0-0.3.pre-beta.tar.xz",
+      "sha256": "fc95c1a7dea918239fcbf05f1b68481276c28690c766b6bfb511f7ec3051473f"
     },
     "aarch64-linux": {
-      "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/linux/flutter_linux_3.50.0-0.2.pre-beta.tar.xz",
-      "sha256": "6516ae185eb8b245bd10fb70197cc77dbdfa0ad084e33ce16fd6a83ca8b013ce",
+      "url": "https://storage.googleapis.com/flutter_infra_release/releases/beta/linux/flutter_linux_3.51.0-0.3.pre-beta.tar.xz",
+      "sha256": "fc95c1a7dea918239fcbf05f1b68481276c28690c766b6bfb511f7ec3051473f",
       "cache": {
         "files": [
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/dart-sdk-linux-arm64.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/dart-sdk-linux-arm64.zip",
             "into": ".",
             "unpack": "zip",
-            "sha256": "3887eaeba1233c9e14d6307dedda18ae401bd7980c0f61b3fa3fbc09a398ffeb"
+            "sha256": "9ba168ad8565a0516c4f3db207013909659f41ccf62ac6cae1bb0ac02e951776"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/engine_stamp.json",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/engine_stamp.json",
             "into": ".",
             "unpack": "file",
-            "sha256": "32669ede9520616e28945f31c6695ec9ecd29cc731590d03c3bdb8defb12e3ed"
+            "sha256": "d8ad600c75169565bef942ff8afcfa012ae821c2be76fc63b1ed171699735c87"
           },
           {
             "url": "https://storage.googleapis.com/flutter_infra_release/flutter/fonts/3012db47f3130e62f7cc0beabff968a33cbec8d8/fonts.zip",
@@ -45,83 +45,83 @@
             "sha256": "31e9428baf1a2b2f485f1110c5899f852649b33d46a2e9b07f9d17752d50190a"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/flutter-web-sdk.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/flutter-web-sdk.zip",
             "into": "flutter_web_sdk",
             "unpack": "zip",
-            "sha256": "af9fe4215c6f75bf47da00aef41bcbd78c7b25c5c129c0c4fddeb5393620f432"
+            "sha256": "c6a2d1b55454ba8062c6a8533d7daa391925916aa12501fcd2fc976c4183da7c"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/sky_engine.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/sky_engine.zip",
             "into": "pkg",
             "unpack": "zip",
-            "sha256": "0427d48c602213e7c8d4a3b9a116daf1f777c97e6b0eea1d4c001c38084c97d2"
+            "sha256": "7f701f2c1762f6b5ee34c222e0c80b7eeacab7243fd3caf9f7e191b2f94012bf"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/flutter_gpu.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/flutter_gpu.zip",
             "into": "pkg",
             "unpack": "zip",
-            "sha256": "88dc43e61ec95f8ac9664ac243a30f28bf2355384b46ad9aa949a02cd7c655b8"
+            "sha256": "88640fea97bbb636cddcf2e70728f194f1b5bad520c950bc84b88c4c5b1b3e7c"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/flutter_patched_sdk.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/flutter_patched_sdk.zip",
             "into": "artifacts/engine/common",
             "unpack": "zip",
             "executable": true,
-            "sha256": "97a33049b0c77c56c15a589a4a5f674da7c40a6eddadc930420218ff65797a76"
+            "sha256": "80d84d130f06b6b1541d03d9f62f56a7f7f67035b70f4d8a6e089a5277d1266a"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/flutter_patched_sdk_product.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/flutter_patched_sdk_product.zip",
             "into": "artifacts/engine/common",
             "unpack": "zip",
             "executable": true,
-            "sha256": "c176181b024dd9da63d53e25746103dd33799908bebc35f5a2126e84ef2533fa"
+            "sha256": "b1ad5adc9605898d3346112cd73014e94c6ecdd69978817f2a927eda0d159475"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/linux-arm64/artifacts.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/linux-arm64/artifacts.zip",
             "into": "artifacts/engine/linux-arm64",
             "unpack": "zip",
             "executable": true,
-            "sha256": "806775d59a19aed786e62a163d9bf166754986ec1b40883d9d66e1c24fa8bb3d"
+            "sha256": "40ebce339e1072e97db82d1a5192038263f03fd978611131e7159e54b5cd6292"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/linux-arm64-debug/linux-arm64-flutter-gtk.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/linux-arm64-debug/linux-arm64-flutter-gtk.zip",
             "into": "artifacts/engine/linux-arm64",
             "unpack": "zip",
             "executable": true,
-            "sha256": "7955a2cc805256e49067184b08c6de6efd741a81feb088f1a7354680c7f100dc"
+            "sha256": "3ea81b1ac0047824c7df066ef161d8e427cab70f3a65e127ef4123de2d63d10f"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/linux-arm64-profile/linux-arm64-flutter-gtk.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/linux-arm64-profile/linux-arm64-flutter-gtk.zip",
             "into": "artifacts/engine/linux-arm64-profile",
             "unpack": "zip",
             "executable": true,
-            "sha256": "a9f683d433802ab45bb9a181cae00c2748dfcde0162f009c94a0f84f3b595e68"
+            "sha256": "48a45316c034a560ee801f3874435958ce7c6a976fa3ac8dc07d072366abc142"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/linux-arm64-release/linux-arm64-flutter-gtk.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/linux-arm64-release/linux-arm64-flutter-gtk.zip",
             "into": "artifacts/engine/linux-arm64-release",
             "unpack": "zip",
             "executable": true,
-            "sha256": "bd9f23ff933e359574dfe67af89e5ac26f98929a0b42c11bded4018cbdfb867d"
+            "sha256": "dbac1bb6f54b0ecb85adb97ec3bbc6f7ab2bcfa6c0ebd6b5b430d20575adffe9"
           },
           {
-            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/c59629b7015c07cde8a989dc286c297bc036a881/linux-arm64/font-subset.zip",
+            "url": "https://storage.googleapis.com/flutter_infra_release/flutter/e98d27d956eb75479e4677bcc651a3d8f0b7eb91/linux-arm64/font-subset.zip",
             "into": "artifacts/engine/linux-arm64",
             "unpack": "zip",
             "executable": true,
-            "sha256": "3603c9552724fdba499b57b8c978d0dca1448793a1e12feed7b426eb07ac702f"
+            "sha256": "3a648db3587582896701f8cc32488da75c32490983ec542499eadb6e2bed36a9"
           }
         ],
         "stamps": {
-          "engine-dart-sdk": "c59629b7015c07cde8a989dc286c297bc036a881",
-          "engine_stamp": "c59629b7015c07cde8a989dc286c297bc036a881",
+          "engine-dart-sdk": "e98d27d956eb75479e4677bcc651a3d8f0b7eb91",
+          "engine_stamp": "e98d27d956eb75479e4677bcc651a3d8f0b7eb91",
           "material_fonts": "flutter_infra_release/flutter/fonts/3012db47f3130e62f7cc0beabff968a33cbec8d8/fonts.zip",
           "gradle_wrapper": "flutter_infra_release/gradle-wrapper/fd5c1f2c013565a3bea56ada6df9d2b8e96d56aa/gradle-wrapper.tgz",
-          "flutter_web_sdk": "c59629b7015c07cde8a989dc286c297bc036a881",
-          "flutter_sdk": "c59629b7015c07cde8a989dc286c297bc036a881",
-          "linux-sdk": "c59629b7015c07cde8a989dc286c297bc036a881",
-          "font-subset": "c59629b7015c07cde8a989dc286c297bc036a881",
-          "flutter_tools": "9c0b99ee217e45b5d0137570994a36ce3b2ad8b9:"
+          "flutter_web_sdk": "e98d27d956eb75479e4677bcc651a3d8f0b7eb91",
+          "flutter_sdk": "e98d27d956eb75479e4677bcc651a3d8f0b7eb91",
+          "linux-sdk": "e98d27d956eb75479e4677bcc651a3d8f0b7eb91",
+          "font-subset": "e98d27d956eb75479e4677bcc651a3d8f0b7eb91",
+          "flutter_tools": "45805c891c14ffae3c43197b92a43e589014a460:"
         }
       },
       "toolPackages": [
@@ -187,13 +187,13 @@
         },
         {
           "name": "code_assets",
-          "version": "2.1.0",
-          "sha256": "828110d598123b5ea96c00c9f3c72105bf79f8ee36c20a39b26209ade421ec57"
+          "version": "2.2.0",
+          "sha256": "1ef22a0be3af9370bd9481ac76db114db92bfe75d5ca2b2d7bc911764478a4d9"
         },
         {
           "name": "code_builder",
-          "version": "4.12.0",
-          "sha256": "aa5932e94c6c39c2f9ec4e5e06dfdd11a9430a61f6c41b6ba75b28ce0c481baf"
+          "version": "4.13.0",
+          "sha256": "811709c1badd02fc054039a13f66e0db1961865f9a314175f68c3eaeebec786f"
         },
         {
           "name": "collection",
@@ -217,8 +217,8 @@
         },
         {
           "name": "crypto",
-          "version": "3.0.7",
-          "sha256": "c8ea0233063ba03258fbcf2ca4d6dadfefe14f02fab57702265467a19f27fadf"
+          "version": "3.0.8",
+          "sha256": "e3626ae6270383c9e3a549f34c9e4cd26c09ae6a9adaab2bf4737a00340efdc4"
         },
         {
           "name": "csslib",
@@ -242,8 +242,8 @@
         },
         {
           "name": "dart_style",
-          "version": "3.1.13",
-          "sha256": "82ade9fc4273f29ed673e33166944465225b4f7fc5d4aaef48605cc751c18fc1"
+          "version": "3.1.14",
+          "sha256": "a0e4f65339b31eb6a9e6a12e14b4682a48d46fbc54a82f4a702396fbdbac63a7"
         },
         {
           "name": "data_assets",
@@ -272,13 +272,13 @@
         },
         {
           "name": "dwds",
-          "version": "27.1.3",
-          "sha256": "91dd4abb4df82dbcc219ba4e9b85d7ee492f7549de9e098bc45a4a40ba7403a7"
+          "version": "27.2.1",
+          "sha256": "6d7b931386a211398f6173ab2d29a8c45d48b1c54fa050a47b901d04ec1aacb8"
         },
         {
           "name": "extension_discovery",
-          "version": "2.1.0",
-          "sha256": "de1fce715ab013cdfb00befc3bdf0914bea5e409c3a567b7f8f144bc061611a7"
+          "version": "2.1.1",
+          "sha256": "45bcb4c7a1de1b9beb82b38a7157b0e5ef967081a744de9a92f1e29c343e7ac8"
         },
         {
           "name": "fake_async",
@@ -312,8 +312,8 @@
         },
         {
           "name": "frontend_server_client",
-          "version": "4.0.0",
-          "sha256": "f64a0333a82f30b0cca061bc3d143813a486dc086b574bfb233b7c1372427694"
+          "version": "4.2.0",
+          "sha256": "2b56423afc7651a81da53ed3a4f9f51e92572293f54d0d54e19b759f13714849"
         },
         {
           "name": "glob",
@@ -347,8 +347,8 @@
         },
         {
           "name": "http_multi_server",
-          "version": "3.2.2",
-          "sha256": "aa6199f908078bb1c5efb8d8638d4ae191aac11b311132c3ef48ce352fb52ef8"
+          "version": "3.2.3",
+          "sha256": "361668bdd71f0ae2dc6d17b75a593520f3c414af6534f9eed1aa72049dd71d18"
         },
         {
           "name": "http_parser",
@@ -452,8 +452,8 @@
         },
         {
           "name": "pubspec_parse",
-          "version": "1.6.0",
-          "sha256": "c38b81cbf34450b67e0265d73433569d12e34782e30ed769c9cc99c9d5f2e796"
+          "version": "1.7.0",
+          "sha256": "9ac81c01ffd6a9cf9b2713288834fbaaf6aebde05ffdf02d380e68b8e06f27d8"
         },
         {
           "name": "record_use",
@@ -462,8 +462,8 @@
         },
         {
           "name": "shelf",
-          "version": "1.4.2",
-          "sha256": "e7dd780a7ffb623c57850b33f43309312fc863fb6aa3d276a754bb299839ef12"
+          "version": "1.4.3",
+          "sha256": "e75e9cf311d7fd712048038cc17c25199c38536c20330d53e7db058b543d5a48"
         },
         {
           "name": "shelf_packages_handler",
@@ -477,8 +477,8 @@
         },
         {
           "name": "shelf_static",
-          "version": "1.1.3",
-          "sha256": "c87c3875f91262785dade62d135760c2c69cb217ac759485334c5857ad89f6e3"
+          "version": "1.2.0",
+          "sha256": "480504af9e5323899c5be26a4f6c2fc4437d50954d39842f0290f4ae733d57b4"
         },
         {
           "name": "shelf_web_socket",
@@ -542,18 +542,18 @@
         },
         {
           "name": "test",
-          "version": "1.32.0",
-          "sha256": "de5d145b0afff7921e5e788a880f52d7e5f3ae24068a202f6fd3b58e4ba26323"
+          "version": "1.33.0",
+          "sha256": "44b2fccf4407bcdb5e105c064c5d6b5e2a640c87761f8b03cdce8cf532d98cfa"
         },
         {
           "name": "test_api",
-          "version": "0.7.14",
-          "sha256": "0a10344e901e5b2e63819567951cb6a06673ed6b84f40462188ff5a0c41f371f"
+          "version": "0.7.15",
+          "sha256": "47481c58bb92d0b1d218f0510ff5647e768f8e1256d07077a151fb520923b51d"
         },
         {
           "name": "test_core",
-          "version": "0.6.20",
-          "sha256": "80f3fb49087454e07e7e07c67578cfdd156c8c3a5227d8b3f47c7b2d019c2e93"
+          "version": "0.6.21",
+          "sha256": "9dec4c178bd61493e1cd2060ffe701fcb61c43da2493e99590fb1b0cc82eb4af"
         },
         {
           "name": "typed_data",
@@ -562,8 +562,8 @@
         },
         {
           "name": "unified_analytics",
-          "version": "8.0.18",
-          "sha256": "28bb11ef24567e720dc1397cba60df03cc5aded5bf6bef4d17b49934402c719b"
+          "version": "8.4.0",
+          "sha256": "4013958a461aafcd9b80baf96b85e1537ae10991a05e7b05f34e4bee6202dfb0"
         },
         {
           "name": "uuid",
@@ -572,8 +572,8 @@
         },
         {
           "name": "vm_service",
-          "version": "15.3.0",
-          "sha256": "5f37239c4851efcef929cea7824e76df7f2f0970aef85d66bbc430afa40e72f0"
+          "version": "15.4.0",
+          "sha256": "89b11d62e1040ee681af3b4f1c97a803ecbf010c6e8b9c5896ee5b08c3bf7b78"
         },
         {
           "name": "vm_service_interface",
@@ -592,8 +592,8 @@
         },
         {
           "name": "web",
-          "version": "1.1.1",
-          "sha256": "868d88a33d8a87b18ffc05f9f030ba328ffefba92d6c127917a2ba740f9cfe4a"
+          "version": "1.1.2",
+          "sha256": "e119e82ac4795c7925103b7cf3768191f33941b99e7ccffbd6c645201d9f606b"
         },
         {
           "name": "web_socket",

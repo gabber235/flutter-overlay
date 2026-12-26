@@ -35,17 +35,22 @@ jobs:
       releases: ${{ steps.plan.outputs.releases }}
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - id: plan
         name: Find channel releases that are not packaged yet
         env:
           CHANNEL: ${{ inputs.channel }}
           VERSION: ${{ inputs.version }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ -n "$CHANNEL" ] && [ -n "$VERSION" ]; then
             releases="$(jq -cn --arg c "$CHANNEL" --arg v "$VERSION" '[{channel: $c, version: $v}]')"
           else
-            releases="$(nix run .#updater -- plan --skip-branches-on origin)"
+            # Only an open pull request holds a release back. A closed one leaves its branch behind,
+            # and the next run tries that release again.
+            pending="$(gh pr list --label update --json headRefName --jq '.[].headRefName')"
+            # shellcheck disable=SC2086
+            releases="$(nix run .#updater -- plan --pending $pending)"
           fi
           echo "releases=$releases" >> "$GITHUB_OUTPUT"
 
@@ -60,7 +65,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - name: Package Flutter ${{ matrix.version }}
         env:
           CHANNEL: ${{ matrix.channel }}
@@ -98,7 +103,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
       - name: Bump the pinned nixpkgs
         run: nix flake update nixpkgs
       - id: pr

@@ -4,7 +4,6 @@
   python3,
   makeWrapper,
   stdenvNoCC,
-  git,
 }:
 stdenvNoCC.mkDerivation {
   pname = "flutter-overlay-updater";
@@ -15,8 +14,7 @@ stdenvNoCC.mkDerivation {
   installPhase = ''
     install -Dm644 $src $out/libexec/flutter_overlay_update.py
     makeWrapper ${lib.getExe python3} $out/bin/flutter-overlay-update \
-      --add-flags $out/libexec/flutter_overlay_update.py \
-      --prefix PATH : ${lib.makeBinPath [ git ]}
+      --add-flags $out/libexec/flutter_overlay_update.py
   '';
   meta.mainProgram = "flutter-overlay-update";
 }

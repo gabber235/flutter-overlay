@@ -41,14 +41,6 @@
         updater = pkgs.callPackage ./updater/tests.nix { };
       });
 
-      apps = forAllSystems (pkgs: {
-        updater = {
-          type = "app";
-          program = lib.getExe self.packages.${pkgs.stdenv.hostPlatform.system}.updater;
-          meta.description = "Package the current release of a Flutter channel";
-        };
-      });
-
       formatter = forAllSystems (pkgs: pkgs.nixfmt);
     };
 }

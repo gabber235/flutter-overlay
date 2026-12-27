@@ -21,7 +21,6 @@ import argparse
 import hashlib
 import json
 import re
-import subprocess
 import sys
 import tarfile
 import urllib.request
@@ -316,7 +315,7 @@ def branch_name(channel: str, version: str) -> str:
 
 
 def plan(current: dict[str, str], kept: set[tuple[str, str]], pending: set[str]) -> list[dict]:
-    """Releases to add: each channel's current version unless it is kept or a branch is pending."""
+    """Releases to add: each channel's current version unless it is kept or pending."""
     return [
         {"channel": channel, "version": version}
         for channel, version in current.items()
@@ -355,16 +354,6 @@ def add_release(
     return {"channel": channel, "version": version, "removed": removed}
 
 
-def remote_branches(repo: Path, remote: str) -> set[str]:
-    output = subprocess.run(
-        ["git", "ls-remote", "--heads", remote], cwd=repo, check=True, text=True, capture_output=True
-    ).stdout
-    prefix = "refs/heads/"
-    return {
-        ref[len(prefix) :] for ref in (line.split()[1] for line in output.splitlines()) if ref.startswith(prefix)
-    }
-
-
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--repo", type=Path, default=Path.cwd(), help="repository root")
@@ -372,9 +361,11 @@ def main(argv: list[str] | None = None) -> int:
 
     plan_parser = commands.add_parser("plan")
     plan_parser.add_argument(
-        "--skip-branches-on",
-        metavar="REMOTE",
-        help="skip releases whose update branch already exists on this git remote",
+        "--pending",
+        nargs="*",
+        default=[],
+        metavar="BRANCH",
+        help="update branches with an open pull request, whose releases are skipped",
     )
 
     update_parser = commands.add_parser("update")
@@ -387,8 +378,7 @@ def main(argv: list[str] | None = None) -> int:
     manifests = fetch_manifests()
 
     if args.command == "plan":
-        pending = remote_branches(repo.root, args.skip_branches_on) if args.skip_branches_on else set()
-        print(json.dumps(plan(current_releases(manifests["linux"]), repo.releases(), pending)))
+        print(json.dumps(plan(current_releases(manifests["linux"]), repo.releases(), set(args.pending))))
         return 0
     version = args.version or current_releases(manifests["linux"])[args.channel]
     print(json.dumps(add_release(repo, manifests, args.channel, version, args.keep, Network()), indent=2))

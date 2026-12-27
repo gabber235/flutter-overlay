@@ -218,7 +218,7 @@ class PlanTest(unittest.TestCase):
             {"stable": "3.50.0", "beta": "3.51.0-0.1.pre"},
         )
 
-    def test_skips_kept_releases_and_pending_branches(self):
+    def test_skips_kept_and_pending_releases(self):
         current = {"stable": "3.50.0", "beta": "3.51.0-0.1.pre"}
         self.assertEqual(
             plan(current, {("stable", "3.50.0")}, set()),
